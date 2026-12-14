@@ -35,7 +35,7 @@
   
 ## 📈 Contribution Activity
   
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZoeImport&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ZoeImport&theme=tokyo-night&hide_border=true&area=true" alt="ZoeImport's daily GitHub contributions" width="100%" />
 
 </div>
 
