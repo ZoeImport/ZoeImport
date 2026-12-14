@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" width="360" height="214" role="img">
+<title>GitHub Stats</title>
+<style>text{font:14px system-ui,sans-serif;fill:#c0caf5}.title{font-size:18px;font-weight:600;fill:#82aaff}.value{font-weight:600;text-anchor:end}.axis{font-size:13px;fill:#a9b1d6}rect.bar{fill:#6895f7}</style>
+<rect width="100%" height="100%" rx="6" fill="#1a1b27"/>
+<text class="title" x="22" y="32">GitHub Stats</text>
+<text x="22" y="66">Stars earned</text><text class="value" x="338" y="66">2</text>
+<text x="22" y="97">Commits (last year)</text><text class="value" x="338" y="97">229</text>
+<text x="22" y="128">Pull requests (last year)</text><text class="value" x="338" y="128">67</text>
+<text x="22" y="159">Issues (last year)</text><text class="value" x="338" y="159">8</text>
+<text x="22" y="190">Repos contributed to (last year)</text><text class="value" x="338" y="190">11</text>
+</svg>

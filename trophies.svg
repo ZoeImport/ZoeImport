@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 174" width="840" height="174" role="img">
+<title>Highlights · last year</title>
+<style>text{font:14px system-ui,sans-serif;fill:#c0caf5}.title{font-size:18px;font-weight:600;fill:#82aaff}.value{font-weight:600;text-anchor:end}.axis{font-size:13px;fill:#a9b1d6}rect.bar{fill:#6895f7}</style>
+<rect width="100%" height="100%" rx="6" fill="#1a1b27"/>
+<text class="title" x="22" y="32">Highlights · last year</text>
+
+<g transform="translate(105 50)" text-anchor="middle">
+  <path d="M-15 5H-24Q-24 21 -11 21 M15 5H24Q24 21 11 21 M0 24V35 M-10 36H10" stroke="#e7b867" fill="none" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-16 0H16V9A16 16 0 0 1 -16 9Z" fill="#ffcd77"/>
+  <path d="M0 4L2 9 8 9 3 13 5 19 0 15 -5 19 -3 13 -8 9 -2 9Z" fill="#814713"/>
+  <text y="73" style="font-size:25px;font-weight:700">4,548</text>
+  <text y="100">Contributions</text>
+</g>
+
+<g transform="translate(315 50)" text-anchor="middle">
+  <path d="M-15 5H-24Q-24 21 -11 21 M15 5H24Q24 21 11 21 M0 24V35 M-10 36H10" stroke="#e7b867" fill="none" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-16 0H16V9A16 16 0 0 1 -16 9Z" fill="#ffcd77"/>
+  <path d="M0 4L2 9 8 9 3 13 5 19 0 15 -5 19 -3 13 -8 9 -2 9Z" fill="#814713"/>
+  <text y="73" style="font-size:25px;font-weight:700">121</text>
+  <text y="100">Active days</text>
+</g>
+
+<g transform="translate(525 50)" text-anchor="middle">
+  <path d="M-15 5H-24Q-24 21 -11 21 M15 5H24Q24 21 11 21 M0 24V35 M-10 36H10" stroke="#e7b867" fill="none" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-16 0H16V9A16 16 0 0 1 -16 9Z" fill="#ffcd77"/>
+  <path d="M0 4L2 9 8 9 3 13 5 19 0 15 -5 19 -3 13 -8 9 -2 9Z" fill="#814713"/>
+  <text y="73" style="font-size:25px;font-weight:700">13</text>
+  <text y="100">Longest streak (days)</text>
+</g>
+
+<g transform="translate(735 50)" text-anchor="middle">
+  <path d="M-15 5H-24Q-24 21 -11 21 M15 5H24Q24 21 11 21 M0 24V35 M-10 36H10" stroke="#e7b867" fill="none" stroke-width="4" stroke-linecap="round"/>
+  <path d="M-16 0H16V9A16 16 0 0 1 -16 9Z" fill="#ffcd77"/>
+  <path d="M0 4L2 9 8 9 3 13 5 19 0 15 -5 19 -3 13 -8 9 -2 9Z" fill="#814713"/>
+  <text y="73" style="font-size:25px;font-weight:700">301</text>
+  <text y="100">Best day</text>
+</g>
+</svg>
