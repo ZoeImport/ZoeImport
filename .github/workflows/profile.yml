@@ -23,7 +23,7 @@ jobs:
           persist-credentials: false
       - name: Generate aggregate cards
         env:
-          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+          GH_TOKEN: ${{ secrets.PROFILE_SEC || github.token }}
         run: node .github/profile.mjs
       - name: Generate contribution snakes
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
