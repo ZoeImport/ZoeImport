@@ -17,8 +17,8 @@
 
 <!-- 统计卡片 -->
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ZoeImport&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&cache_seconds=86400" alt="GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZoeImport&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&hide=javascript,html,css" />
+  <img src="https://raw.githubusercontent.com/ZoeImport/ZoeImport/output/stats.svg" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/ZoeImport/ZoeImport/output/languages.svg" alt="Most used languages" />
 </div>
 
 <br/>
@@ -35,7 +35,7 @@
   
 ## 📈 Contribution Activity
   
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ZoeImport&theme=tokyo-night&hide_border=true&area=true" alt="ZoeImport's daily GitHub contributions" width="100%" />
+<img src="https://raw.githubusercontent.com/ZoeImport/ZoeImport/output/activity.svg" alt="Daily GitHub contributions over the last 31 days" width="100%" />
 
 </div>
 
@@ -46,18 +46,44 @@
 
 ## 💻 Tech Stack
 
-**Backend & Infrastructure**
+**Languages & Backend**
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white)
 ![GORM](https://img.shields.io/badge/GORM-087CFA?style=for-the-badge&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-**Databases & Cache**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-343434?style=for-the-badge&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0369A1?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Databases, Cache & Messaging**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**AI & Agents**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-5145CD?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-24292F?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-B65C38?style=for-the-badge&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-0D9488?style=for-the-badge)
 
 **DevOps & Tools**
 
@@ -66,10 +92,9 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Others**
-
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![K3s](https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-554488?style=for-the-badge&logo=gitlab&logoColor=white)
 
 </div>
 
@@ -80,7 +105,7 @@
 
 ## 🏆 GitHub Profile Trophy
 
-<img src="https://github-profile-trophy.vercel.app/?username=ZoeImport&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10" />
+<img src="https://raw.githubusercontent.com/ZoeImport/ZoeImport/output/trophies.svg" alt="Contribution milestones over the last year" width="100%" />
 
 </div>
 
