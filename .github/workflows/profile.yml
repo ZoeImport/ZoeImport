@@ -1,0 +1,47 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: profile-cards
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Generate aggregate cards
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_SEC || github.token }}
+        run: node .github/profile.mjs
+      - name: Generate contribution snakes
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: output
+          path: output
+      - name: Publish only profile SVGs
+        run: |
+          files=({stats,languages,activity,trophies,github-contribution-grid-snake,github-contribution-grid-snake-dark}.svg)
+          for file in "${files[@]}"; do cp "dist/$file" output/; done
+          cd output
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile cards'
+          git push origin HEAD:output
