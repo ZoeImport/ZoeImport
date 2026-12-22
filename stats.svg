@@ -4,8 +4,8 @@
 <rect width="100%" height="100%" rx="6" fill="#1a1b27"/>
 <text class="title" x="22" y="32">GitHub Stats</text>
 <text x="22" y="66">Stars earned</text><text class="value" x="338" y="66">2</text>
-<text x="22" y="97">Commits (last year)</text><text class="value" x="338" y="97">232</text>
-<text x="22" y="128">Pull requests (last year)</text><text class="value" x="338" y="128">69</text>
+<text x="22" y="97">Commits (last year)</text><text class="value" x="338" y="97">235</text>
+<text x="22" y="128">Pull requests (last year)</text><text class="value" x="338" y="128">72</text>
 <text x="22" y="159">Issues (last year)</text><text class="value" x="338" y="159">8</text>
 <text x="22" y="190">Repos contributed to (last year)</text><text class="value" x="338" y="190">11</text>
 </svg>
